@@ -1,0 +1,26 @@
+name: Newest Minecraft version
+
+on:
+  schedule:
+    - cron: '0 9 * * 1'
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+      - name: Find the newest Paper version
+        id: paper
+        run: bash .github/test-server.sh find >> "$GITHUB_OUTPUT"
+      - uses: actions/setup-java@v4
+        with:
+          distribution: temurin
+          java-version: ${{ steps.paper.outputs.java }}
+      - run: mvn -B package
+      - name: Test the plugin on Minecraft ${{ steps.paper.outputs.version }}
+        run: bash .github/test-server.sh run "${{ steps.paper.outputs.url }}"
