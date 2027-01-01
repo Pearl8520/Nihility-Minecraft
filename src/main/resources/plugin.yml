@@ -1,0 +1,7 @@
+name: Nihility
+version: ${project.version}
+main: app.nihility.minecraft.NihilityPlugin
+api-version: '1.16'
+author: Pearl8520
+website: https://nihility.app
+description: Links your Minecraft chat with a Discord channel through the Nihility bot.
