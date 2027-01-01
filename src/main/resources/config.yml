@@ -1,0 +1,18 @@
+# The code you get from /guild-settings > Minecraft in your Discord server.
+# Keep it private. Restart the server after changing anything in here.
+code: ''
+
+# What gets sent to Discord.
+send:
+  chat: true
+  joins-and-leaves: true
+  deaths: true
+  advancements: true
+  server-start-and-stop: true
+
+# Don't send chat messages that not everyone online can see, like party or staff chat.
+# Turn this off if messages are missing because players use /ignore.
+only-public-chat: true
+
+# How Discord messages look in Minecraft.
+discord-format: '&9[Discord] &f{name}: {message}'
