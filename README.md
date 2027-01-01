@@ -2,8 +2,6 @@
 
 This is the Minecraft plugin for my Discord bot, [Nihility](https://nihility.app). It links your Minecraft chat with a channel in your Discord server.
 
-**Not released yet, so there's nothing to download for now.**
-
 ## Features
 
 - Minecraft chat gets sent to Discord, and Discord messages get sent to Minecraft
